@@ -295,7 +295,7 @@ difference() {
         // Threaded shaft
         translate([0, 0, 2.5])
         threaded_rod(
-            d=23.25,           // Same diameter as the hole
+            d=23,           // Smaller than the hole for tolerance
             l=20,           // Length of threaded part
             pitch=3,        // Same pitch as the hole
             internal=false, // External threads
